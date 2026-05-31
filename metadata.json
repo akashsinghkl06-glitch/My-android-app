@@ -1,0 +1,6 @@
+{
+  "name": "Synergy Workspace",
+  "description": "Secure, end-to-end encrypted workplace communication app featuring real-time chat, HD voice/video calling, administrative dashboards, and collaboration tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
